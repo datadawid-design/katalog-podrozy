@@ -221,7 +221,7 @@ def main(today=None, offline=False):
 
     catalog = {
         "generated": now_iso(),
-        "next_refresh": "co tydzień w poniedziałek ok. 6:00 czasu polskiego",
+        "next_refresh": "co tydzień w poniedziałek ok. 5:00 (zimą) lub 6:00 (latem)",
         "status": status or prev.get("status", {}),
         "profile": {k: profile[k] for k in ("home_airport", "alt_airports", "alt_rule", "preferences")},
         "child_birth_month": profile["travellers"]["child_birth_month"],
