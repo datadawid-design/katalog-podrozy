@@ -1,0 +1,39 @@
+name: Cotygodniowe odświeżenie katalogu
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"   # poniedziałek 04:00 UTC = 5:00 zimą / 6:00 latem w Polsce
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testy przed pobraniem danych
+        run: python -m unittest discover -s tests -v
+      - name: Pobranie danych i budowa katalogu
+        env:
+          SITE_URL: https://datadawid-design.github.io/katalog-podrozy/
+        run: python pipeline/build.py
+      - name: Walidacja wygenerowanego katalogu
+        run: python -m unittest discover -s tests
+      - name: Zapis zmian
+        run: |
+          git config user.name "katalog-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data docs/feed.xml cache
+          if git diff --cached --quiet; then echo "Brak zmian"; exit 0; fi
+          git commit -m "Odświeżenie danych $(date -u +%Y-%m-%d)" -m "Co-authored-by: Perplexity <noreply@perplexity.ai>"
+          git push

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog podróży z Gdańska: oferty dla rodziny 2+1 i psa</title>
+  <meta name="description" content="Osobisty katalog podróży z wylotem z Gdańska: butikowe hotele dla rodziny z 2-latkiem, ceny lotów i gotowe oferty biur odświeżane co tydzień.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0e0d0b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0d0b'/%3E%3Cpath d='M4 22c6-8 18-8 24 0' stroke='%23ede5d3' stroke-width='3' fill='none'/%3E%3Ccircle cx='16' cy='11' r='4' fill='%23ede5d3'/%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="Zmiany tygodnia" href="feed.xml">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@700,800&f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <img class="hero__img" src="img/hero.webp" alt="Linoryt: rodzina z małym dzieckiem i whippetem na ścieżce nad morzem o wschodzie słońca" width="1400" height="788" fetchpriority="high">
+    <div class="wrap hero__body">
+      <div>
+        <p class="kicker">Katalog podróży · wylot z Gdańska</p>
+        <h1>Butikowe wakacje dla trojga i psa</h1>
+        <p class="lede">Wybrane kierunki z kameralnymi hotelami dla rodziny z 2-latkiem, tanie loty z Gdańska, gotowe oferty biur i okazje w klasie biznes. Fakty mają źródła, oceny są podpisane jako oceny, a braki danych są pokazane wprost.</p>
+      </div>
+      <div class="status" id="status" aria-live="polite"><span class="chip">Ładowanie danych…</span></div>
+    </div>
+  </header>
+
+  <nav class="nav" aria-label="Sekcje">
+    <ul>
+      <li><a href="#ranking">Ranking</a></li>
+      <li><a href="#kierunki">Kierunki</a></li>
+      <li><a href="#biura">Oferty biur</a></li>
+      <li><a href="#okazje">Okazje</a></li>
+      <li><a href="#biznes">Klasa biznes</a></li>
+      <li><a href="#pies">Z psem</a></li>
+      <li><a href="#inspiracje">Inspiracje</a></li>
+      <li><a href="#metoda">Metoda</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="ranking">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Ranking na wybrany miesiąc</h2>
+            <p id="child-age">Wybierz miesiąc wyjazdu. Ranking liczy się od nowa z danych z tego tygodnia.</p>
+          </div>
+        </div>
+        <div class="controls" role="group" aria-label="Ustawienia rankingu">
+          <div class="months" id="months" role="group" aria-label="Miesiąc wyjazdu"></div>
+          <label class="toggle"><input type="checkbox" id="opt-dog"> Jedzie z nami pies</label>
+          <label class="toggle"><input type="checkbox" id="opt-direct"> Tylko lot bez przesiadki z GDN</label>
+          <label class="toggle"><input type="checkbox" id="opt-room"> Potwierdzona osobna sypialnia</label>
+          <label class="toggle"><input type="checkbox" id="opt-fav"> Tylko ulubione</label>
+        </div>
+        <div class="ranking" id="ranking-list"><div class="skeleton"></div><div class="skeleton"></div></div>
+      </div>
+    </section>
+
+    <section id="kierunki">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Kierunki</h2>
+            <p>Hotele sprawdzone pod kątem dziecka, osobnej sypialni, psa i jakości. Kliknij kartę, żeby zobaczyć źródła, ceny lotów na 12 miesięcy, klimat i tłok.</p>
+          </div>
+        </div>
+        <div class="grid" id="cards"></div>
+      </div>
+    </section>
+
+    <section id="biura">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Gotowe oferty biur z wylotem z Gdańska</h2>
+            <p id="rb-intro">Rainbow: hotele Elite, Premium i Światowe marki. Cena za całą rodzinę (2 dorosłych i dziecko), z lotem z Gdańska.</p>
+          </div>
+        </div>
+        <div class="controls" role="group" aria-label="Filtry ofert">
+          <label class="field">Kraj <select id="rb-country"><option value="">wszystkie</option></select></label>
+          <label class="field">Maks. cena <input id="rb-max" type="number" inputmode="numeric" step="1000" min="0" placeholder="zł" style="width:110px"></label>
+          <label class="field">Min. ocena <select id="rb-rating"><option value="0">dowolna</option><option value="5">5,0/6</option><option value="5.5">5,5/6</option></select></label>
+          <label class="toggle"><input type="checkbox" id="rb-cat"> Tylko kierunki z katalogu</label>
+        </div>
+        <div class="table-wrap"><table id="rb-table"><caption class="sr-only">Oferty Rainbow</caption><thead></thead><tbody></tbody></table></div>
+        <div id="alt" class="block"></div>
+      </div>
+    </section>
+
+    <section id="okazje">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Okazje tygodnia</h2>
+            <p>Wpisy z Fly4free i Wakacyjnych Piratów, które dotyczą wylotu z Gdańska, klasy biznes albo luksusowych ofert w kierunkach z katalogu. Tytuły są oryginalne.</p>
+          </div>
+          <div class="seg" id="deal-tags" role="group" aria-label="Filtr okazji"></div>
+        </div>
+        <div class="deals" id="deals"></div>
+      </div>
+    </section>
+
+    <section id="biznes">
+      <div class="wrap split">
+        <img src="img/biznes.webp" alt="Linoryt: kabina klasy biznes, dziecko śpi na rozłożonym fotelu" width="820" height="615" loading="lazy">
+        <div>
+          <h2>Klasa biznes, gdy jest okazja</h2>
+          <p class="muted" id="biz-rule"></p>
+          <ul class="facts" id="biz-facts"></ul>
+          <div class="block">
+            <h3>Porównaj ceny biznesu z Gdańska</h3>
+            <p class="meta">Linki otwierają Google Flights z klasą biznes dla wybranego miesiąca; ceny sprawdzasz sam, bo nie ma do nich darmowego źródła danych.</p>
+            <div class="hotel__tags" id="biz-links"></div>
+          </div>
+          <div class="block"><h3>Okazje w klasie biznes</h3><div id="biz-deals" class="facts"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pies">
+      <div class="wrap">
+        <div class="split">
+          <img src="img/pies.webp" alt="Linoryt: whippet siedzi na pokładzie promu obok samochodu" width="820" height="615" loading="lazy">
+          <div>
+            <h2>Wariant z psem</h2>
+            <p class="muted">Waga Waszej suczki nie jest mi znana, więc limity hoteli porównuję z medianą wagi suk whippeta: 13,3 kg według danych weterynaryjnych z Wielkiej Brytanii (<a href="https://dogbreedwiki.com/en/breeds/whippet/" target="_blank" rel="noopener">Dog Breed Wiki</a>). Ryanair nie przewozi zwierząt, a LOT przewozi psy powyżej 8 kg w luku (<a href="https://www.lot.com/pl/en/journey/special-services/traveling-with-pets" target="_blank" rel="noopener">LOT</a>).</p>
+            <p class="note">Najprostsze są wyjazdy autem: Garda, Toskania i Bornholm (prom ze specjalnymi kabinami dla zwierząt na trasie Gdynia–Karlskrona).</p>
+          </div>
+        </div>
+        <div class="table-wrap block"><table id="dog-table"><caption class="sr-only">Polityka hoteli wobec psów</caption><thead><tr><th>Hotel</th><th>Kierunek</th><th>Psy</th><th class="num">Limit</th><th>Opłata</th><th>Źródło</th></tr></thead><tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="inspiracje">
+      <div class="wrap">
+        <div class="section-head"><div><h2>Z Twoich zapisanych postów</h2><p>Sygnały z eksportu zapisanych postów Instagrama i co z nimi zrobiłem.</p></div></div>
+        <div class="deals" id="ig"></div>
+        <div class="block"><h3>Wykluczone po sprawdzeniu</h3><ul class="facts" id="excluded"></ul></div>
+      </div>
+    </section>
+
+    <section id="metoda">
+      <div class="wrap cols">
+        <div>
+          <h2>Jak to działa</h2>
+          <ul class="facts">
+            <li>Co tydzień w poniedziałek rano GitHub Actions uruchamia automat w Pythonie. Nie używa AI ani Perplexity, więc nie zużywa tokenów.</li>
+            <li>Źródła: Rainbow (oferty i ceny dla rodziny), Ryanair (najtańsze loty w obie strony na 5–10 nocy), Fly4free i Wakacyjni Piraci (okazje), Open-Meteo (klimat z 8 lat), Eurostat (natężenie turystyki i sezonowość).</li>
+            <li>Jeśli źródło zawiedzie, zostają poprzednie dane z datą, a status pokazuje błąd. Nic nie jest dopisywane z pamięci.</li>
+            <li>Ceny Ryanair są za lot w obie strony: 2 miejsca, a od 2. urodzin córki 3 miejsca. Bez bagażu rejestrowanego i opłaty za niemowlę.</li>
+            <li>Informacje o hotelach zebrałem i sprawdziłem 30.12.2026. Automat ich nie odświeża, bo zmieniają się rzadko; przed rezerwacją sprawdź je w źródle.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Wzór rankingu</h2>
+          <ul class="facts" id="weights"></ul>
+          <p class="note">Brak danych nie jest liczony jako zero ani jako średnia: ten składnik wypada z wyniku, a pasek jest kreskowany. Pewność mojej oceny pokazuję osobno.</p>
+          <p class="meta">Kanał RSS ze zmianami tygodnia: <a href="feed.xml">feed.xml</a> · Dane: <a href="data/catalog.json">catalog.json</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap" id="foot">Katalog prywatny. Ceny i dostępność sprawdzaj u sprzedawcy przed rezerwacją.</div></footer>
+
+  <dialog id="dlg" aria-labelledby="dlg-title">
+    <div class="dlg__head"><h2 id="dlg-title" style="margin:0"></h2><button class="btn btn--ghost" id="dlg-close" type="button">Zamknij</button></div>
+    <div class="dlg__body" id="dlg-body"></div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

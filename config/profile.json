@@ -1,0 +1,24 @@
+{
+  "_opis": "Profil podróżnych używany przez automat. Celowo bez imion i pełnych dat urodzenia, bo repozytorium jest publiczne.",
+  "home_airport": "GDN",
+  "alt_airports": ["WAW"],
+  "alt_rule": {
+    "_opis": "Oferta z innego lotniska pojawia się tylko, gdy jest bardzo korzystna: tańsza od najtańszej z Gdańska o co najmniej 25% i o co najmniej 1500 zł dla całej rodziny.",
+    "min_saving_pct": 25,
+    "min_saving_pln": 1500
+  },
+  "travellers": {
+    "adults": 2,
+    "adult_birth_years": [1992, 1993],
+    "child_birth_month": "2025-08",
+    "dog": {"breed": "whippet", "has_pet_passport": true, "weight_kg": null, "_uwaga": "Waga psa nieznana. Limity hoteli porównujemy z medianą wagi suk whippeta 13,3 kg i oznaczamy jako niepewne."}
+  },
+  "rainbow_birth_dates": ["1992-06-01", "1993-01-01", "2025-08-01"],
+  "preferences": {
+    "luxury_boutique": true,
+    "separate_child_bedroom_preferred": true,
+    "business_class_if_bargain": true,
+    "avoid_crowds": true,
+    "adults_only_excluded": true
+  }
+}

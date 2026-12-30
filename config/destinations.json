@@ -1,0 +1,1367 @@
+{
+ "_opis": "Kuratorowana lista kierunków. Każdy fakt ma źródło (src). Pole 'ocena' to moja interpretacja z podaną pewnością, oddzielona od faktów. Wartość null oznacza brak potwierdzonych danych.",
+ "checked": "2026-12-30",
+ "destinations": [
+  {
+   "id": "chania",
+   "name": "Zachodnia Kreta",
+   "place": "Chania i okolice",
+   "country": "Grecja",
+   "cc": "GR",
+   "lat": 35.51,
+   "lon": 24.02,
+   "nuts3": "EL434",
+   "season_geo": "EL",
+   "rainbow_match": [
+    "Kreta - Chania",
+    "Kreta Chania"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "CHQ",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Trasa w siatce Ryanair z Gdańska; nie ma jej w zimowym rozkładzie, więc jest sezonowa.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Ammos Hotel",
+     "url": "https://www.ammoshotel.com/",
+     "kind": "butik przy plaży, 33 pokoje",
+     "facts": [
+      {
+       "t": "Hotel rodzinny z 33 studiami i suitami, przyjmuje gości w każdym wieku; plaża piaszczysta, płytka i osłonięta.",
+       "src": "https://www.i-escape.com/ammos-hotel"
+      },
+      {
+       "t": "Każde studio ma aneks kuchenny i balkon lub taras.",
+       "src": "https://www.i-escape.com/ammos-hotel"
+      }
+     ],
+     "kids": "wszystkie grupy wiekowe; klubu dla 2-latka nie potwierdzono",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": true,
+      "limit_kg": null,
+      "fee": null,
+      "t": "Przyjmuje psy ułożone, przyzwyczajone do hoteli i przyjazne dzieciom.",
+      "src": "https://www.ammoshotel.com/faq/hotel-policies/"
+     },
+     "price": {
+      "t": "od 142 GBP za noc (najtańszy pokój)",
+      "src": "https://www.i-escape.com/ammos-hotel",
+      "date": "2026-11-29"
+     },
+     "service": "i-escape opisuje obsługę jako bardzo dobrą (\"superbly serviced\").",
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Najwygodniej mieszkać w Kato Stalos lub Agia Marina: długie piaszczyste plaże z łagodnym zejściem.",
+     "src": "https://szykujwalizke.pl/blog/chania-z-dzieckiem"
+    },
+    {
+     "t": "Na lagunę Balos z małym dzieckiem wygodniej popłynąć statkiem z portu koło Kissamos.",
+     "src": "https://szykujwalizke.pl/blog/chania-z-dzieckiem"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Kalyves i Almyrida nad zatoką Souda to spokojniejsza alternatywa z mniejszą liczbą hoteli.",
+     "src": "https://szykujwalizke.pl/blog/chania-z-dzieckiem"
+    }
+   ],
+   "dog_route": "Ryanair nie przewozi zwierząt (poza psami asystującymi), więc z psem na Kretę trzeba szukać innej linii z przewozem w luku.",
+   "ocena": {
+    "t": "Świetny butik dla rodzin, ale region Chanii ma bardzo wysokie natężenie turystyki. Jedźcie w maju, czerwcu albo październiku.",
+    "pewnosc": 0.75
+   },
+   "dog_src": "https://help.ryanair.com/hc/en-cy/articles/12890968181521-Does-Ryanair-carry-animals",
+   "car_with_dog": false
+  },
+  {
+   "id": "pafos",
+   "name": "Cypr Zachodni",
+   "place": "Pafos i Latchi",
+   "country": "Cypr",
+   "cc": "CY",
+   "lat": 34.77,
+   "lon": 32.42,
+   "nuts3": "CY000",
+   "season_geo": "CY",
+   "rainbow_match": [
+    "Cypr"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "PFO",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Kursuje także zimą.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    },
+    {
+     "from": "GDN",
+     "to": "LCA",
+     "airline": "Wizz Air",
+     "direct": true,
+     "note": "Larnaka, w zimowej siatce.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Almyra",
+     "url": "https://www.almyra.com/",
+     "kind": "hotel z kolekcji Design Hotels, 187 pokoi",
+     "facts": [
+      {
+       "t": "Członek Design Hotels; klub dla dzieci, spa tylko dla dorosłych, motyw \"Family Friendly\".",
+       "src": "https://www.designhotels.com/hotels/cyprus/paphos/almyra/"
+      }
+     ],
+     "kids": "klub dla dzieci (wiek nie podany)",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": true,
+      "limit_kg": 15,
+      "fee": "25 € za noc",
+      "t": "Psy do 15 kg w pokojach Terrace Garden View, Terrace Sea View i Kyma Suites.",
+      "src": "https://www.almyra.com/faq"
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": null
+    },
+    {
+     "name": "Anassa",
+     "url": "https://www.anassa.com/",
+     "kind": "luksusowy resort w stylu wioski",
+     "facts": [
+      {
+       "t": "Klub Titans dla dzieci od 4 miesięcy do 2 lat i klub Griffins dla 3–4 lat, codziennie 9:30–17:30 poza środami.",
+       "src": "https://www.sovereign.com/holidays/cyprus/latchi/hotels/anassa/"
+      },
+      {
+       "t": "Ma suity rodzinne i wille z prywatnymi basenami.",
+       "src": "https://www.sovereign.com/holidays/cyprus/latchi/hotels/anassa/"
+      }
+     ],
+     "kids": "klub od 4 miesięcy",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": true,
+      "limit_kg": 12,
+      "fee": "200 € za pobyt",
+      "t": "Psy do 12 kg w wybranych kategoriach pokoi i rezydencji.",
+      "src": "https://www.anassa.com/hotel/pets-at-anassa"
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": true
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Z małym dzieckiem najwygodniej przy Coral Bay, ok. 11 km na północ od Pafos: piaszczysta plaża i płytka woda.",
+     "src": "https://szykujwalizke.pl/blog/pafos-z-dzieckiem"
+    },
+    {
+     "t": "Przy wielu hotelach w samym Pafos do morza schodzi się po skałach lub drabinką, więc zejście trzeba sprawdzić.",
+     "src": "https://szykujwalizke.pl/blog/pafos-z-dzieckiem"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Rzymskie mozaiki w Parku Archeologicznym i fort w porcie są w zasięgu spaceru z Kato Pafos.",
+     "src": "https://szykujwalizke.pl/blog/pafos-z-dzieckiem"
+    }
+   ],
+   "dog_route": "Psy przyjmują oba hotele, ale z limitem wagi: Almyra do 15 kg, Anassa do 12 kg. Mediana wagi suk whippeta to 13,3 kg, więc Anassa może nie przejść.",
+   "ocena": {
+    "t": "Najlepszy kompromis na ciepło od marca do listopada z lotem bez przesiadki przez cały rok. Anassa ma najmłodszy klub dziecięcy w całym katalogu.",
+    "pewnosc": 0.8
+   },
+   "car_with_dog": false
+  },
+  {
+   "id": "apulia",
+   "name": "Apulia",
+   "place": "Fasano i Savelletri",
+   "country": "Włochy",
+   "cc": "IT",
+   "lat": 40.83,
+   "lon": 17.37,
+   "nuts3": "ITF44",
+   "season_geo": "IT",
+   "rainbow_match": [
+    "Apulia"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "BDS",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Brindisi; trasa sezonowa (nie ma jej w zimowym rozkładzie).",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Borgo Egnazia",
+     "url": "https://www.borgoegnazia.com/",
+     "kind": "luksusowa wioska-resort",
+     "facts": [
+      {
+       "t": "Kluby dla dzieci od 3 do 16 lat i restauracja Da Frisella dla najmłodszych.",
+       "src": "https://www.privata.travel/properties/borgo-egnazia"
+      },
+      {
+       "t": "27 willi Le Case z ogrodami i basenami; rodziny z dziećmi do 13 lat mieszkają w Il Borgo lub Le Case.",
+       "src": "https://www.privata.travel/properties/borgo-egnazia"
+      },
+      {
+       "t": "To duży kompleks (ponad 180 pokoi i willi), a nie kameralna kryjówka.",
+       "src": "https://www.privata.travel/properties/borgo-egnazia"
+      }
+     ],
+     "kids": "kluby od 3 lat",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": true,
+      "limit_kg": 35,
+      "fee": "50 € za dzień",
+      "t": "Małe i średnie psy do 35 kg, tylko w wybranych częściach resortu.",
+      "src": "https://guide.michelin.com/is/en/hotels-stays/savelletri-di-fasano/borgo-egnazia-5839"
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": false
+    },
+    {
+     "name": "Masseria Torre Coccaro",
+     "url": "https://www.mrandmrssmith.com/luxury-hotels/masseria-torre-coccaro",
+     "kind": "butik w ufortyfikowanej masserii, 37 pokoi",
+     "facts": [
+      {
+       "t": "Dzieci do 2 lat bez opłat, od 2 do 12 lat 90 € za noc; opieka nad dziećmi i dziecięcy klub plażowy w czerwcu–wrześniu.",
+       "src": "https://www.mrandmrssmith.com/luxury-hotels/masseria-torre-coccaro"
+      },
+      {
+       "t": "Własna stadnina z kucykami dla dzieci, spa Aveda i 14-metrowy jacht.",
+       "src": "https://www.mrandmrssmith.com/luxury-hotels/masseria-torre-coccaro"
+      }
+     ],
+     "kids": "kucyki, klub plażowy (sezon)",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": null,
+      "t": "Brak potwierdzonej polityki wobec psów.",
+      "src": null
+     },
+     "price": {
+      "t": "od 504 USD za noc (najtańszy pokój dwuosobowy)",
+      "src": "https://www.mrandmrssmith.com/luxury-hotels/masseria-torre-coccaro",
+      "date": "2026-12"
+     },
+     "service": null,
+     "toddler_care": true
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Zoosafari w Fasano to według Italia.it największy park zwierząt we Włoszech, z 6-kilometrową trasą safari przejeżdżaną autem.",
+     "src": "https://szykujwalizke.pl/blog/apulia-z-dzieckiem"
+    },
+    {
+     "t": "Dzielnica trulli w Alberobello: spacer zajmuje 2–3 godziny.",
+     "src": "https://szykujwalizke.pl/blog/apulia-z-dzieckiem"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Polignano a Mare na klifie, Groty Castellana i degustacja oliwy w masserii.",
+     "src": "https://whichfamilyvacation.com/things-to-do/fasano"
+    }
+   ],
+   "dog_route": "Borgo Egnazia przyjmuje psy do 35 kg, więc whippet zmieści się w limicie. Dojazd autem z Gdańska to bardzo długa trasa; samolotem pies leci tylko w luku z liniami, które to oferują.",
+   "ocena": {
+    "t": "Prowincja Brindisi ma niskie natężenie turystyki, a hotele są na najwyższym poziomie. Jedyny w katalogu kierunek, gdzie luksus, małe tłumy i pies dają się połączyć.",
+    "pewnosc": 0.8
+   },
+   "car_with_dog": true
+  },
+  {
+   "id": "sycylia",
+   "name": "Sycylia Południowa",
+   "place": "Sciacca, Agrigento, Palermo",
+   "country": "Włochy",
+   "cc": "IT",
+   "lat": 37.51,
+   "lon": 13.08,
+   "nuts3": "ITG14",
+   "season_geo": "IT",
+   "rainbow_match": [
+    "Sycylia"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "PMO",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Palermo, przez cały rok.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    },
+    {
+     "from": "GDN",
+     "to": "CTA",
+     "airline": "Ryanair / Wizz Air",
+     "direct": true,
+     "note": "Katania.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Verdura Resort (Rocco Forte)",
+     "url": "https://www.roccofortehotels.com/hotels-and-resorts/verdura-resort/",
+     "kind": "luksusowy resort nad morzem",
+     "facts": [
+      {
+       "t": "Program Rocco Forte Kids przyjmuje dzieci w każdym wieku; dla 0–3 lat opieka za dopłatą, opiekunka dostępna całą dobę.",
+       "src": "https://www.roccofortehotels.com/hotels-and-resorts/verdura-resort/families/"
+      },
+      {
+       "t": "Verdùland (w wysokim sezonie): plac zabaw, basen dla dzieci i sala zabaw.",
+       "src": "https://www.roccofortehotels.com/hotels-and-resorts/verdura-resort/families/"
+      }
+     ],
+     "kids": "opieka 0–3 lat za dopłatą",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": null,
+      "t": "Brak potwierdzonej polityki wobec psów.",
+      "src": null
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": true
+    },
+    {
+     "name": "Villa del Gattopardo Suites & Spa",
+     "url": "https://sicilyluxury.com/villa-del-gattopardo-suites-spa-en/",
+     "kind": "12 suit w XVIII-wiecznej willi w Palermo",
+     "facts": [
+      {
+       "t": "12 suit, ogrody, basen i spa w dawnej rezydencji między centrum Palermo a Mondello.",
+       "src": "https://sicilyluxury.com/villa-del-gattopardo-suites-spa-en/"
+      },
+      {
+       "t": "W ofercie jest Deluxe Family Suite dla 4+ osób.",
+       "src": "https://www.booking.com/hotel/it/principe-lampedusa-boutique.en-gb.html"
+      }
+     ],
+     "kids": "suita rodzinna",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": null,
+      "t": "Brak potwierdzonej polityki wobec psów.",
+      "src": null
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Muzeum Zabawek w Sciacce (Museo del Giocattolo) ma ocenę 4,9 i jest na 1. miejscu wśród 42 atrakcji miasta w TripAdvisor.",
+     "src": "https://www.tripadvisor.com/Attraction_Review-g580230-d7039422-Reviews-Museo_Del_Giocattolo_Sciacca-Sciacca_Province_of_Agrigento_Sicily.html"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Stare miasto Sciakki nad portem rybackim, poranny targ rybny i tradycja wód termalnych.",
+     "src": "https://sicily-pasta-villa.lovable.app/en/things-to-do-in-sciacca"
+    }
+   ],
+   "dog_route": null,
+   "ocena": {
+    "t": "Agrigento ma niskie natężenie turystyki, a Palermo ma lot z Gdańska przez cały rok. Dobry plan to 2–3 noce w Palermo i reszta w Verdurze.",
+    "pewnosc": 0.7
+   },
+   "car_with_dog": false
+  },
+  {
+   "id": "toskania",
+   "name": "Toskania i Umbria",
+   "place": "Montalcino, Valdarno, Reschio",
+   "country": "Włochy",
+   "cc": "IT",
+   "lat": 43.08,
+   "lon": 11.43,
+   "nuts3": "ITI19",
+   "season_geo": "IT",
+   "rainbow_match": [
+    "Toskania"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "PSA",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Piza; trasa sezonowa.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    },
+    {
+     "from": "GDN",
+     "to": "FCO",
+     "airline": "Ryanair / Wizz Air",
+     "direct": true,
+     "note": "Rzym, przez cały rok.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Rosewood Castiglion del Bosco",
+     "url": "https://www.rosewoodhotels.com/en/castiglion-del-bosco",
+     "kind": "luksusowa posiadłość winiarska",
+     "facts": [
+      {
+       "t": "Klub Rosewood Explorers dla 3–11 lat, codziennie 10:30–18:30; dzieci poniżej 3 lat z opiekunem; klub zamknięty 7.01–18.03.2027.",
+       "src": "https://www.rosewoodhotels.com/en/castiglion-del-bosco/experiences/rosewood-explorers-children"
+      }
+     ],
+     "kids": "klub od 3 lat",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": null,
+      "t": "Brak potwierdzonej polityki wobec psów.",
+      "src": null
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": false
+    },
+    {
+     "name": "Il Borro (Relais & Châteaux)",
+     "url": "https://www.ilborro.it/",
+     "kind": "posiadłość 700 ha rodziny Ferragamo",
+     "facts": [
+      {
+       "t": "Łóżeczko lub dostawka dla dziecka do 12 lat bez opłat.",
+       "src": "https://www.ticati.com/hotel/il-borro-88476/"
+      },
+      {
+       "t": "Goście chwalą obsługę; personel oprowadził dzieci po kuchni.",
+       "src": "https://www.ticati.com/hotel/il-borro-88476/"
+      }
+     ],
+     "kids": "łóżeczko gratis",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": true,
+      "limit_kg": null,
+      "fee": null,
+      "t": "Zwierzęta na zapytanie.",
+      "src": "https://www.ticati.com/hotel/il-borro-88476/"
+     },
+     "price": null,
+     "service": "Pozytywne opinie o obsłudze (Google i TiCATi).",
+     "toddler_care": null
+    },
+    {
+     "name": "Reschio, domy na wynajem",
+     "url": "https://www.reschio.com/",
+     "kind": "posiadłość w Umbrii z Twoich zapisanych postów",
+     "facts": [
+      {
+       "t": "Hotel Castello di Reschio przyjmuje gości od 12 lat; rodzinom z młodszymi dziećmi poleca domy na wynajem na terenie posiadłości.",
+       "src": "https://www.reschio.com/the-rooms/suites-castello"
+      },
+      {
+       "t": "W hotelu zwierzęta są niedozwolone.",
+       "src": "https://www.reschio.com/the-rooms/suites-castello"
+      }
+     ],
+     "kids": "tylko domy na wynajem",
+     "separate_bedroom": true,
+     "dogs": {
+      "allowed": false,
+      "t": "W hotelu nie; zasady w domach na wynajem nie zostały potwierdzone.",
+      "src": "https://www.reschio.com/the-rooms/suites-castello"
+     },
+     "price": null,
+     "service": null,
+     "ig": "Zapisany post @aashhhhh wymienia Reschio wśród hoteli na podróż poślubną.",
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Z dziećmi 0–6 lat najlepiej sprawdza się model agroturystyki: basen, zwierzęta gospodarskie i krótkie wypady.",
+     "src": "https://tinytrailseurope.com/destinations/tuscany.php"
+    },
+    {
+     "t": "Piazza del Campo w Sienie to według przewodnika jeden z najbezpieczniejszych dużych placów w Europie dla maluchów.",
+     "src": "https://tinytrailseurope.com/destinations/tuscany.php"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Połączenie wsi, kąpieli, jedzenia i zwiedzania w półdniowych porcjach (Florencja, Siena).",
+     "src": "https://littlebritsabroad.com/2026/04/27/tuscany-with-kids/"
+    }
+   ],
+   "dog_route": "Il Borro przyjmuje zwierzęta na zapytanie, więc to opcja na wyjazd autem z psem.",
+   "ocena": {
+    "t": "Najlepsze miejsce dla Was jako dorosłych (wino, kuchnia, krajobraz), a dla 2-latka spokojne i bez atrakcji typu park wodny. Prowincja Siena ma średnie natężenie turystyki.",
+    "pewnosc": 0.7
+   },
+   "car_with_dog": true
+  },
+  {
+   "id": "garda",
+   "name": "Jezioro Garda",
+   "place": "Riva del Garda",
+   "country": "Włochy",
+   "cc": "IT",
+   "lat": 45.89,
+   "lon": 10.84,
+   "nuts3": "ITH20",
+   "season_geo": "IT",
+   "rainbow_match": [
+    "Jezioro Garda",
+    "Garda"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "BGY",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Bergamo, przez cały rok.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    },
+    {
+     "from": "GDN",
+     "to": "VRN",
+     "airline": "Wizz Air",
+     "direct": true,
+     "note": "Werona tylko 16.01–27.03.2027.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    },
+    {
+     "from": "GDN",
+     "to": "VRN",
+     "airline": "Rainbow (czarter)",
+     "direct": true,
+     "note": "Soboty 30.01, 6.02 i 13.02.2027, powrót tydzień później.",
+     "src": "https://www.tanie-loty.com.pl/czytelnia/aktualnosci/gdansk-werona-rainbow-czarter-soboty-30-stycznia-13-lutego/"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Du Lac et Du Parc Grand Resort",
+     "url": "https://dulacetduparc.com/",
+     "kind": "resort 4* superior w siedmiohektarowym parku",
+     "facts": [
+      {
+       "t": "Baby Space dla dzieci 0–3 lat i Paolino Club dla 3–10 lat, plac zabaw, menu dziecięce.",
+       "src": "https://hotels.eingecheckt.de/en/du-lac-et-du-parc-grand-resort-riva-del-garda-italy/"
+      },
+      {
+       "t": "Bungalowy z 1–4 pokojami i własną kuchnią.",
+       "src": "https://hotels.eingecheckt.de/en/du-lac-et-du-parc-grand-resort-riva-del-garda-italy/"
+      },
+      {
+       "t": "Kategoria 4* superior, czyli o klasę niżej niż pozostałe hotele w katalogu.",
+       "src": "https://hotels.eingecheckt.de/en/du-lac-et-du-parc-grand-resort-riva-del-garda-italy/"
+      }
+     ],
+     "kids": "Baby Space od 0 lat",
+     "separate_bedroom": true,
+     "dogs": {
+      "allowed": true,
+      "limit_kg": null,
+      "fee": "30 € za psa za noc",
+      "t": "Psy mile widziane.",
+      "src": "https://hotels.eingecheckt.de/en/du-lac-et-du-parc-grand-resort-riva-del-garda-italy/"
+     },
+     "price": null,
+     "service": null,
+     "history": "Pytałeś już o dojazd do tego hotelu z Gdańska.",
+     "toddler_care": true
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Starówka Rivy jest deptakiem, wygodnym z wózkiem; plaże z placami zabaw: Sabbioni i Spiaggia dei Pini.",
+     "src": "https://www.dolcerivadowntown.it/en/guides/riva-del-garda-with-kids.html"
+    },
+    {
+     "t": "Wodospad Cascata del Varone, czynny cały rok poza 25.12; bilet rodzinny 2+2 kosztuje 24 €.",
+     "src": "https://www.dolcerivadowntown.it/en/guides/riva-del-garda-with-kids.html"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Szlak Sentiero del Ponale, ścieżka rowerowa wzdłuż Sarki do Arco i wypad nad Lago di Ledro.",
+     "src": "https://bestoflakegarda.com/towns/things-to-do-in-riva-del-garda/"
+    }
+   ],
+   "dog_route": "Najprostszy wyjazd z psem w katalogu: autem, hotel przyjmuje psy za 30 € za noc i ma bungalowy z osobnymi pokojami.",
+   "ocena": {
+    "t": "Najlepsza opcja na wyjazd z psem i najwygodniejsza z dzieckiem dzięki bungalowom. Prowincja Trento ma wysokie natężenie turystyki, więc lepiej jechać poza lipcem i sierpniem.",
+    "pewnosc": 0.75
+   },
+   "car_with_dog": true
+  },
+  {
+   "id": "majorka",
+   "name": "Majorka Zachodnia",
+   "place": "Deià i Sóller",
+   "country": "Hiszpania",
+   "cc": "ES",
+   "lat": 39.75,
+   "lon": 2.65,
+   "nuts3": "ES532",
+   "season_geo": "ES",
+   "rainbow_match": [
+    "Majorka"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "PMI",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Palma; trasa sezonowa.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Belmond La Residencia",
+     "url": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca",
+     "kind": "luksusowy hotel w artystycznej wiosce",
+     "facts": [
+      {
+       "t": "Hotel rodzinny; Smile Club dla 4–12 lat od maja do września.",
+       "src": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca/faqs"
+      },
+      {
+       "t": "Wille z kilkoma sypialniami, prywatnymi basenami i osobną obsługą.",
+       "src": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca/faqs"
+      },
+      {
+       "t": "Hotel jest zamknięty do 16.03.2027.",
+       "src": "https://www.belmond.com/en/hotels/europe/spain/la-residencia-mallorca"
+      }
+     ],
+     "kids": "klub od 4 lat",
+     "separate_bedroom": true,
+     "dogs": {
+      "allowed": null,
+      "t": "Brak potwierdzonej polityki wobec psów.",
+      "src": null
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": false
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Uwaga: strome, schodkowe uliczki Deià są trudne z wózkiem; najbliższa piaszczysta plaża jest w Port de Sóller.",
+     "src": "https://excellenceluxuryvillas.com/luxury-travel-guides/deia-family-guide/"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Spacer do ruin zamku Alaró przez tarasy oliwne, z obiadem w Es Verger.",
+     "src": "https://www.mallorcahiking.com/before-you-go/walking-mallorca-with-kids"
+    }
+   ],
+   "dog_route": null,
+   "ocena": {
+    "t": "Luksus na najwyższym poziomie, ale Majorka ma jedno z najwyższych natężeń turystyki w Europie, a Deià jest trudne z 2-latkiem. Wybierz ją tylko na maj albo październik.",
+    "pewnosc": 0.6
+   },
+   "car_with_dog": false
+  },
+  {
+   "id": "korfu",
+   "name": "Korfu",
+   "place": "Kommeno, Korfu",
+   "country": "Grecja",
+   "cc": "GR",
+   "lat": 39.65,
+   "lon": 19.86,
+   "nuts3": "EL622",
+   "season_geo": "EL",
+   "rainbow_match": [
+    "Korfu"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "CFU",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Trasa sezonowa.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Domes of Corfu",
+     "url": "https://domesresorts.com/domesofcorfu/",
+     "kind": "resort rodzinny, 236 pokoi (w tym 122 suity)",
+     "facts": [
+      {
+       "t": "Sapphire Sublime Family Suite to otwarta przestrzeń dla 2 dorosłych, 2 dzieci i niemowlęcia.",
+       "src": "https://www.mrandmrssmith.com/luxury-hotels/domes-of-corfu"
+      },
+      {
+       "t": "Klub dziecięcy i bardzo płytki Splash Park obok.",
+       "src": "https://www.mrandmrssmith.com/luxury-hotels/domes-of-corfu"
+      },
+      {
+       "t": "Sezon 2027 startuje 22 kwietnia.",
+       "src": "https://domesresorts.com/domesofcorfu/pet-policy/"
+      }
+     ],
+     "kids": "klub i Splash Park",
+     "separate_bedroom": false,
+     "dogs": {
+      "allowed": true,
+      "limit_kg": null,
+      "fee": "100 € za pobyt",
+      "t": "Małe i średnie psy, jeden na pokój; możliwa opieka nad psem.",
+      "src": "https://domesresorts.com/domesofcorfu/pet-policy/"
+     },
+     "price": {
+      "t": "od 226 USD za noc (najtańszy pokój)",
+      "src": "https://www.mrandmrssmith.com/luxury-hotels/domes-of-corfu",
+      "date": "2026-12"
+     },
+     "service": null,
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Aqualand ma brodzik i strefę zabaw dla 2–8 lat; dzieci poniżej 3,5 roku wchodzą za darmo.",
+     "src": "https://tillytravels.com/destinations/corfu/"
+    },
+    {
+     "t": "Punkt widokowy Kanoni i rejs na Mysią Wyspę: nisko lądujące samoloty i krótki rejs łódką.",
+     "src": "https://whenderlust.com/destinations/corfu/with-kids"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Zatoki Paleokastritsy i twierdza w mieście Korfu.",
+     "src": "https://tillytravels.com/destinations/corfu/"
+    }
+   ],
+   "dog_route": null,
+   "ocena": {
+    "t": "Najtańszy luksus w katalogu i bardzo dobry klub dla dzieci, ale to duży resort, nie butik. Korfu ma wysokie natężenie turystyki latem.",
+    "pewnosc": 0.65
+   },
+   "car_with_dog": false
+  },
+  {
+   "id": "gozo",
+   "name": "Gozo",
+   "place": "Santa Lucija, Gozo",
+   "country": "Malta",
+   "cc": "MT",
+   "lat": 36.04,
+   "lon": 14.24,
+   "nuts3": "MT002",
+   "season_geo": "MT",
+   "rainbow_match": [
+    "Malta"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "MLA",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Malta, przez cały rok; na Gozo dalej promem.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Santa Lucia Boutique Hotel",
+     "url": "https://www.santaluciaboutiquehotel.com/",
+     "kind": "mały butik na wsi",
+     "facts": [
+      {
+       "t": "Signature Suite mieści rodzinę 2+2; są też pokoje połączone drzwiami dla rodzin.",
+       "src": "https://www.santaluciaboutiquehotel.com/signature-suite/"
+      },
+      {
+       "t": "Basen zewnętrzny, jacuzzi, lounge na dachu, recepcja całą dobę.",
+       "src": "https://www.santaluciaboutiquehotel.com/signature-suite/"
+      }
+     ],
+     "kids": "suita rodzinna",
+     "separate_bedroom": true,
+     "dogs": {
+      "allowed": null,
+      "t": "Brak potwierdzonej polityki wobec psów.",
+      "src": null
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Ramla Bay: miękki piasek i łagodnie opadające dno; w Xlendi osłonięta, spokojna zatoka.",
+     "src": "https://meetgozo.com/pl/gozo-z-dziecmi/"
+    },
+    {
+     "t": "Świątynie Ġgantija, jedne z najstarszych na świecie, i zatoka Dwejra na zachód słońca.",
+     "src": "https://www.justlovemalta.com/with-a-toddler/"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Gozo: ok. 38 tys. mieszkańców, ciszej, spokojniej i taniej niż na Malcie.",
+     "src": "https://podroze.onet.pl/plaze/piotr-ibrahim-kalwas-na-wyspie-gozo-najwieksze-atrakcje-co-zobaczyc/bqgq3xy"
+    }
+   ],
+   "dog_route": null,
+   "ocena": {
+    "t": "Najmniej tłumów w całym katalogu (twarde dane Eurostatu) i lot z Gdańska przez cały rok. Hotel jest kameralny, ale skromniejszy niż resorty z czołówki.",
+    "pewnosc": 0.75
+   },
+   "car_with_dog": false
+  },
+  {
+   "id": "douro",
+   "name": "Dolina Douro",
+   "place": "Lamego",
+   "country": "Portugalia",
+   "cc": "PT",
+   "lat": 41.16,
+   "lon": -7.79,
+   "nuts3": "PT11D",
+   "season_geo": "PT",
+   "rainbow_match": [
+    "Portugalia"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "OPO",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Porto, w zimie w czwartki i soboty.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Six Senses Douro Valley",
+     "url": "https://www.sixsenses.com/en/hotels-resorts/europe/portugal/douro-valley/",
+     "kind": "pięciogwiazdkowa posiadłość winiarska",
+     "facts": [
+      {
+       "t": "Przyjmuje dzieci w każdym wieku i ma zajęcia rodzinne, ale nie ma klasycznego klubu dla dzieci.",
+       "src": "https://sixsensesdourovalley.bookresorts.com/"
+      },
+      {
+       "t": "Spa od 14 lat; dzieci do 12 lat mogą korzystać z krytego basenu w wyznaczonych godzinach porannych.",
+       "src": "https://sixsensesdourovalley.bookresorts.com/"
+      }
+     ],
+     "kids": "brak klubu",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": null,
+      "t": "Brak potwierdzonej polityki wobec psów.",
+      "src": null
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": false
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Uczciwie: przewodnik ocenia Douro jako trudne dla dzieci poniżej 5 lat; żadna z 6 atrakcji nie dostała 4–5/5 dla 3–5 lat.",
+     "src": "https://whenderlust.com/destinations/douro/with-kids"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Historyczny pociąg Régua–Tua i rejsy po rzece; winiarnia Quinta da Pacheca przyjmuje rodziny.",
+     "src": "https://fwtmagazine.com/discovering-the-ultimate-kid-friendly-douro-valley/"
+    }
+   ],
+   "dog_route": null,
+   "ocena": {
+    "t": "Region bardzo spokojny i luksusowy dla Was, ale słaby dla 2-latka. Lepszy za 2–3 lata.",
+    "pewnosc": 0.7
+   },
+   "car_with_dog": false
+  },
+  {
+   "id": "taghazout",
+   "name": "Maroko Atlantyckie",
+   "place": "Taghazout Bay",
+   "country": "Maroko",
+   "cc": "MA",
+   "lat": 30.52,
+   "lon": -9.69,
+   "nuts3": null,
+   "season_geo": null,
+   "rainbow_match": [
+    "Maroko"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "AGA",
+     "airline": "Ryanair",
+     "direct": true,
+     "note": "Agadir, w zimowej siatce.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    },
+    {
+     "from": "GDN",
+     "to": "AGA",
+     "airline": "Wizz Air",
+     "direct": true,
+     "note": "Wtorki i soboty, od stycznia 2027 także czwartki.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Fairmont Taghazout Bay",
+     "url": "https://all.accor.com/hotel/A7Z3/index.en.shtml",
+     "kind": "pięciogwiazdkowy resort nad oceanem",
+     "facts": [
+      {
+       "t": "Oznaczony jako przyjazny rodzinom; klub dla dzieci z brodzikiem i klub dla nastolatków.",
+       "src": "https://all.accor.com/hotel/A7Z3/index.en.shtml"
+      },
+      {
+       "t": "Pierwsze Fairmont Spa w regionie.",
+       "src": "https://all.accor.com/hotel/A7Z3/index.en.shtml"
+      }
+     ],
+     "kids": "klub z brodzikiem",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": null,
+      "t": "Brak potwierdzonej polityki wobec psów.",
+      "src": null
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Szeroka, płaska plaża i promenada w Agadirze przejezdne z wózkiem (5/5 dla 3–5 lat); Crocoparc z placami zabaw (4/5).",
+     "src": "https://whenderlust.com/destinations/agadir/with-kids"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Dwie plaże z małymi falami do nauki surfingu i skalne baseny Paradise Valley u podnóża Atlasu.",
+     "src": "https://advised-traveler.com/en/taghazout-with-kids/"
+    }
+   ],
+   "dog_route": null,
+   "ocena": {
+    "t": "Zimowe słońce z dwiema liniami bez przesiadki z Gdańska. Poza UE, więc brak porównywalnych danych o tłumach.",
+    "pewnosc": 0.6
+   },
+   "car_with_dog": false
+  },
+  {
+   "id": "teneryfa",
+   "name": "Teneryfa Południowa",
+   "place": "Costa Adeje",
+   "country": "Hiszpania",
+   "cc": "ES",
+   "lat": 28.09,
+   "lon": -16.74,
+   "nuts3": "ES709",
+   "season_geo": "ES",
+   "rainbow_match": [
+    "Teneryfa"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "TFS",
+     "airline": "Wizz Air",
+     "direct": true,
+     "note": "W zimowej siatce.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    },
+    {
+     "from": "GDN",
+     "to": "TFS",
+     "airline": "LOT przez Warszawę",
+     "direct": false,
+     "note": "Przykład z lot.com: 28.03–10.04.2027 od 1525 zł w obie strony.",
+     "src": "https://www.lot.com/pl/pl/loty/loty-do-europy/loty-do-hiszpanii/loty-na-teneryfe"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Royal Hideaway Corales Suites",
+     "url": "https://www.barcelo.com/en-gb/royal-hideaway-corales-suites/",
+     "kind": "luksusowy hotel w kolekcji Luxury Collection easyJet",
+     "facts": [
+      {
+       "t": "Restauracje z gwiazdkami Michelin, trzy podgrzewane baseny, pokoje z prywatnym basenem.",
+       "src": "https://www.easyjet.com/en/holidays/spain/tenerife/costa-adeje/royal-hideaway-corales-suites"
+      },
+      {
+       "t": "Spa i dwa baseny są w siostrzanym hotelu tylko dla dorosłych.",
+       "src": "https://www.easyjet.com/en/holidays/spain/tenerife/costa-adeje/royal-hideaway-corales-suites"
+      }
+     ],
+     "kids": "klub dla dzieci (wiek nie podany)",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": null,
+      "t": "Brak potwierdzonej polityki wobec psów.",
+      "src": null
+     },
+     "price": {
+      "t": "pakiet easyJet od 1521 GBP za osobę za 7 nocy z lotem z Wielkiej Brytanii",
+      "src": "https://www.easyjet.com/en/holidays/spain/tenerife/costa-adeje/royal-hideaway-corales-suites",
+      "date": "2026-12-30"
+     },
+     "service": null,
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Od 2 lat: zabawa w osłoniętej wodzie Playa de las Vistas i półtoragodzinny rejs z obserwacją wielorybów.",
+     "src": "https://tenerife-fun-tours.com/en/guides/tenerife-with-a-toddler/"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Przejazd przez park narodowy Teide z dwoma przystankami; wąwóz Masca musi poczekać kilka lat.",
+     "src": "https://tenerife-fun-tours.com/en/guides/tenerife-with-a-toddler/"
+    }
+   ],
+   "dog_route": null,
+   "ocena": {
+    "t": "Najpewniejsze ciepło zimą bez przesiadki (Wizz Air), ale Teneryfa ma wysokie natężenie turystyki. Kanary rozważacie też na zimę 2027/28.",
+    "pewnosc": 0.6
+   },
+   "car_with_dog": false
+  },
+  {
+   "id": "bornholm",
+   "name": "Bornholm",
+   "place": "Północne wybrzeże, Gudhjem–Allinge",
+   "country": "Dania",
+   "cc": "DK",
+   "lat": 55.24,
+   "lon": 14.87,
+   "nuts3": "DK014",
+   "season_geo": "DK",
+   "rainbow_match": [],
+   "flights": [],
+   "ground": [
+    {
+     "t": "Z Polski nie ma bezpośredniego promu na Bornholm; trasa: Świnoujście–Ystad (ok. 7–8 h) i katamaran do Rønne (80 min).",
+     "src": "https://colberg.pl/blog/bornholm-z-kolobrzegu/"
+    },
+    {
+     "t": "Z Gdyni do Karlskrony psy płyną w specjalnych kabinach na promach Stena Spirit, Stena Ebba i Stena Estelle; kabin jest mało.",
+     "src": "https://www.stenaline.pl/obsluga-klienta/przed-podroza/czy-moge-zabrac-ze-soba-swoje-zwierze"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Stammershalle Badehotel",
+     "url": "https://stammershalle-badehotel.dk/en/",
+     "kind": "klasyczny hotel nadmorski z restauracją gourmet",
+     "facts": [
+      {
+       "t": "Od 1 maja psy są mile widziane, z pakietem dla psa.",
+       "src": "https://stammershalle-badehotel.dk/en/"
+      },
+      {
+       "t": "Hotel stawia na \"cichy luksus\", kuchnię i krajobraz; ma KlippeSpa.",
+       "src": "https://stammershalle-badehotel.dk/en/"
+      }
+     ],
+     "kids": null,
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": true,
+      "limit_kg": null,
+      "fee": null,
+      "t": "Psy mile widziane (pakiet dla psa).",
+      "src": "https://stammershalle-badehotel.dk/en/"
+     },
+     "price": null,
+     "service": null,
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Krótkie odległości, płytkie plaże na południu, aquapark i centrum nauki z dinozaurami.",
+     "src": "https://bornholm-online.pl/bornholm-z-dzieckiem/"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Ponad 230 km oznakowanych ścieżek rowerowych.",
+     "src": "https://zwiedz.pl/bornholm-z-dziecmi-dlaczego-ta-wyspa-to-idealny-cel-na-rodzinny-wyjazd/"
+    }
+   ],
+   "dog_route": "Autem i promem, bez lotu: pies jedzie z Wami. To najprostsza opcja z psem obok Gardy.",
+   "ocena": {
+    "t": "Spokojna opcja na lato z psem i niskim natężeniem turystyki, ale bez gwarancji ciepła.",
+    "pewnosc": 0.65
+   },
+   "car_with_dog": true
+  },
+  {
+   "id": "oman",
+   "name": "Oman, Musandam",
+   "place": "Zighy Bay",
+   "country": "Oman",
+   "cc": "OM",
+   "lat": 25.71,
+   "lon": 56.37,
+   "nuts3": null,
+   "season_geo": null,
+   "rainbow_match": [
+    "Oman"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "SHJ",
+     "airline": "Air Arabia",
+     "direct": true,
+     "note": "Szardża, od 14.12.2026, 5 razy w tygodniu. Czy jest klasa biznes: brak danych.",
+     "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+    },
+    {
+     "from": "WAW",
+     "to": "DXB",
+     "airline": "Emirates",
+     "direct": true,
+     "note": "Z Warszawy; klasa biznes i premium economy.",
+     "src": "https://www.emirates.com/english/destinations/waw/dxb/flights-from-warsaw-to-dubai/"
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Six Senses Zighy Bay",
+     "url": "https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/oman/zighy-bay/",
+     "kind": "82 wille z prywatnymi basenami",
+     "facts": [
+      {
+       "t": "Najlepiej pasuje rodzinom z dziećmi 4–10 lat; ma klub dla dzieci.",
+       "src": "https://finestfamilyhotels.com/hotels/six-senses-zighy-bay/"
+      },
+      {
+       "t": "Ostrzeżenie: prywatne baseny nie są ogrodzone, a przy wspólnym basenie nie ma ratownika.",
+       "src": "https://finestfamilyhotels.com/hotels/six-senses-zighy-bay/"
+      },
+      {
+       "t": "Wille dwusypialniowe od ok. 1757 € za noc w połowie lipca 2027.",
+       "src": "https://finestfamilyhotels.com/hotels/six-senses-zighy-bay/"
+      }
+     ],
+     "kids": "klub (najlepszy dla 4–10 lat)",
+     "separate_bedroom": true,
+     "dogs": {
+      "allowed": false,
+      "t": "LOT nie przewozi zwierząt w kabinie ani luku do Dubaju; ten kierunek bez psa.",
+      "src": "https://www.lot.com/pl/en/journey/special-services/traveling-with-pets"
+     },
+     "price": {
+      "t": "Pool Villa ok. 1011 € za noc dla 2 dorosłych ze śniadaniem (połowa lipca 2027)",
+      "src": "https://finestfamilyhotels.com/hotels/six-senses-zighy-bay/",
+      "date": "2026-12-29"
+     },
+     "service": null,
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Bassa Beach koło Khasab: mała, osłonięta, zwykle spokojna plaża; półdniowy rejs dhow z delfinami.",
+     "src": "https://siestatofiesta.com/d/oman/musandam/kids/"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Nurkowanie przy Lima Rock, ok. 40 minut łodzią od strony Zighy Bay.",
+     "src": "https://siestatofiesta.com/d/oman/musandam/thingstodo/"
+    }
+   ],
+   "dog_route": null,
+   "ocena": {
+    "t": "Kierunek na zimę i na lot w klasie biznes przez Dubaj. Nowy lot Air Arabia z Gdańska do Szardży skraca dojazd. Przy 2-latku trzeba pilnować nieogrodzonego basenu.",
+    "pewnosc": 0.6
+   },
+   "car_with_dog": false
+  },
+  {
+   "id": "seszele",
+   "name": "Seszele",
+   "place": "Félicité, Praslin, Mahé",
+   "country": "Seszele",
+   "cc": "SC",
+   "lat": -4.32,
+   "lon": 55.87,
+   "nuts3": null,
+   "season_geo": null,
+   "rainbow_match": [
+    "Seszele"
+   ],
+   "flights": [
+    {
+     "from": "GDN",
+     "to": "SEZ",
+     "airline": "brak lotu bez przesiadki",
+     "direct": false,
+     "note": "Z przesiadką, np. w Dubaju lub Dosze; klasa biznes zależna od przewoźnika.",
+     "src": null
+    }
+   ],
+   "hotels": [
+    {
+     "name": "Six Senses Zil Pasyon",
+     "url": "https://www.sixsenses.com/en/hotels-resorts/middle-east-africa/seychelles/zil-pasyon/",
+     "kind": "32 wille na prywatnej wyspie Félicité",
+     "facts": [
+      {
+       "t": "Przyjmuje dzieci w każdym wieku, ale najlepiej sprawdza się z dziećmi powyżej 6 lat; zapewnia łóżeczka, krzesełka i wózki.",
+       "src": "https://www.mrandmrssmith.com/luxury-hotels/six-senses-zil-pasyon"
+      }
+     ],
+     "kids": "najlepszy 6+",
+     "separate_bedroom": null,
+     "dogs": {
+      "allowed": false,
+      "t": "Lot długodystansowy z przesiadką; nie analizowano przewozu psa.",
+      "src": null
+     },
+     "price": {
+      "t": "od 2004 USD za noc",
+      "src": "https://www.mrandmrssmith.com/luxury-hotels/six-senses-zil-pasyon",
+      "date": "2026-12"
+     },
+     "service": null,
+     "toddler_care": null
+    }
+   ],
+   "toddler": [
+    {
+     "t": "Z dzieckiem najlepiej w kwietniu–maju albo październiku–listopadzie, gdy wiatr jest najsłabszy; z maluchem mieszkać na Mahé (szpital) lub Praslin.",
+     "src": "https://szykujwalizke.pl/blog/seszele-z-dzieckiem"
+    }
+   ],
+   "adults": [
+    {
+     "t": "Praslin: spokojne płytkie plaże, np. Anse Volbert, i las Vallée de Mai.",
+     "src": "https://oneday-itinerary.com/pl/afryka/seszele/seszele-z-dziecmi/"
+    }
+   ],
+   "dog_route": null,
+   "ocena": {
+    "t": "Najbardziej odludna opcja i zgodna z Twoim zapisanym postem (Seszele dla 0–2 lat), ale najdroższa i z najdłuższym lotem.",
+    "pewnosc": 0.55
+   },
+   "car_with_dog": false
+  }
+ ],
+ "ig_signals": [
+  {
+   "t": "18 pomysłów na rodzinne podróże: dla 0–2 lat Seszele, Bretania i Abu Zabi; dla 3–5 lat Laponia, Toskania i Malediwy; dla 6–8 lat Oman.",
+   "who": "@tinytravelersbigmemories",
+   "url": "https://www.instagram.com/reel/DfDAOokudQ7/",
+   "status": "W katalogu: Seszele, Toskania, Oman. Bretanii nie ma, bo z Gdańska nie ma tam bezpośredniego lotu Ryanaira."
+  },
+  {
+   "t": "Hotele na podróż poślubną: Singita, Eriro Alpine Hide, Reschio, Yazz Collective.",
+   "who": "@aashhhhh",
+   "url": "https://www.instagram.com/reel/De9hRC1MfCS/",
+   "status": "Eriro przyjmuje tylko dorosłych (nastolatki od 14 lat), a hotel Reschio gości od 12 lat. Reschio jest w katalogu jako domy na wynajem dla rodzin."
+  },
+  {
+   "t": "Hotele Hoxton i 25hours na miasta, Casa Cook na wakacje.",
+   "who": "@adambartkowiakk",
+   "url": "https://www.instagram.com/reel/Dd3tuYOtTIh/",
+   "status": "Casa Cook to dziś sieć tylko dla dorosłych, a hotelu w Chanii nie ma już w ofercie, więc odpada. Hoxton i 25hours to hotele miejskie, poza zakresem wakacji z maluchem."
+  },
+  {
+   "t": "Hotele, które nie wyglądają na prawdziwe, w Chinach.",
+   "who": "@travelrached",
+   "url": "https://www.instagram.com/reel/DfHXATtu_wu/",
+   "status": "Lista hoteli jest wysyłana w wiadomości prywatnej, więc nie znam nazw. Nie dodaję."
+  }
+ ],
+ "excluded": [
+  {
+   "t": "Eriro Alpine Hide (Austria): tylko dla dorosłych, nastolatki od 14 lat.",
+   "src": "https://www.foratravel.com/trip-reports/15Hjlnn6eBIicRinK2d1Qj/review-of-eriro-rethinking-the-traditional-alpine-hideaway-thomas-stadler"
+  },
+  {
+   "t": "Ten Mallorca (Sineu): pokoje dla gości od 16 lat.",
+   "src": "https://www.tenmallorca.com/"
+  },
+  {
+   "t": "Casa Cook Chania: nie ma jej już na liście hoteli marki, a Casa Cook reklamuje się dziś jako sieć tylko dla dorosłych.",
+   "src": "https://casacook.com/our-hotels/"
+  }
+ ],
+ "business": {
+  "facts": [
+   {
+    "t": "Z Gdańska latają do hubów przesiadkowych: Lufthansa do Frankfurtu, Finnair do Helsinek, SAS do Kopenhagi, KLM do Amsterdamu, LOT do Warszawy, Brukseli i Stambułu.",
+    "src": "https://www.airport.gdansk.pl/aktualnosci/89-kierunkow-w-zimowej-siatce-lotow-z-gdanska"
+   },
+   {
+    "t": "Emirates lata z Warszawy do Dubaju bez przesiadki i ma klasę biznes oraz premium economy.",
+    "src": "https://www.emirates.com/english/destinations/waw/dxb/flights-from-warsaw-to-dubai/"
+   },
+   {
+    "t": "Ryanair nie przewozi zwierząt na pokładzie, poza psami asystującymi na wybranych trasach.",
+    "src": "https://help.ryanair.com/hc/en-cy/articles/12890968181521-Does-Ryanair-carry-animals"
+   }
+  ],
+  "rule": "Klasa biznes trafia do katalogu tylko jako okazja z kanałów promocji (Fly4free, Wakacyjni Piraci) albo jako link do porównania. Automat nie zna cen biznesu, bo nie ma do nich darmowego API."
+ }
+}
